@@ -26,7 +26,13 @@ A Flutter mobile app to explore the ancient Silk Road city of Taraz, Kazakhstan.
 4. Run `flutter run`
 
 ## Screenshots
-(Add screenshots here)
+
+<img width="1290" height="6492" alt="image" src="https://github.com/user-attachments/assets/97a32c70-b31a-4020-b7a8-5f201e32a37e" />
+<img width="1290" height="2700" alt="image" src="https://github.com/user-attachments/assets/9b851921-a38f-4450-be36-498bceceeb52" />
+<img width="1290" height="5037" alt="image" src="https://github.com/user-attachments/assets/590a268f-8bf6-4e25-9364-88b39334f565" />
+<img width="1290" height="4800" alt="image" src="https://github.com/user-attachments/assets/4fefd27b-9935-4862-b6a8-3f0743806bec" />
+
+
 
 ## Developer
 Built by Magzhan
